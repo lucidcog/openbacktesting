@@ -4123,11 +4123,11 @@
       "source": "docs/core/index.md",
       "sourceSha256": "0ca3b08cd946c8fbff8fda92d14653de255261b092ea69fec5e25ce8762ed15a",
       "target": "docs/core/index.md",
-      "targetSha256": "09ff5d88d53d658845f837949895ae168562a33753e838cc4511c093626be812",
+      "targetSha256": "43d70097198001ec0ec0591ee257ce0014656190440778c206faa11929c43e5c",
       "changes": [
         "English language standardization of project-authored prose and diagnostics; numerical behavior and established identifiers preserved.",
         "Reworked user documentation, runnable recipes, module navigation, and reference generation; runtime behavior unchanged.",
-        "Refresh target identity for previously committed documentation banner; original source digest retained.",
+        "Remove analytics attributes from manual navigation links.",
         "Link Studio, local development, and contribution guides."
       ]
     },
@@ -6798,11 +6798,11 @@
       "source": "python/core/README.md",
       "sourceSha256": "46505b2068203d3966dc8f658b4c162e5b45f84247a644f275e16bce4d6dac5a",
       "target": "README.md",
-      "targetSha256": "1ab10d9666dd0416447444a7860638a3c3091baf76cadf14015d247a0da3a09c",
+      "targetSha256": "c653c3b095b3c068fb7abe3a699e9a9d51c7a2e072dd36f4bb1796f11e912bbb",
       "changes": [
         "Rewrote standalone package installation, development, minimal backtest, and identity-compatibility instructions.",
         "English language standardization of project-authored prose and diagnostics; numerical behavior and established identifiers preserved.",
-        "Reorganized the English README, added multilingual navigation and Pineify paid sponsorship, and linked detailed reference material.",
+        "Reorganized the English README, added multilingual navigation, and linked detailed reference material.",
         "Added Simplified Chinese as the second README language and updated translation coverage.",
         "Reworked user documentation, runnable recipes, module navigation, and reference generation; runtime behavior unchanged.",
         "Linked documentation entry points and chapter references to the published documentation site.",

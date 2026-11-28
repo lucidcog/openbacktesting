@@ -24,5 +24,5 @@
 
 - 主要影响 `docs/assets/`、`studio/web/src/`、`studio/web/index.html`、必要的前端资源构建接入、`docs/theme/`、`docs/core/_static/`、`mkdocs.yml`、`scripts/docs_site.py`、第一方 README 及相关文档与布局检查。
 - 运行时只消费本地品牌资产，不要求额外远程字体请求或修改全站界面字体；发布资产必须进入现有 Docs 构建和 Studio 分发产物。
-- Pineify 赞助商标识、TradingView 图表归因及 vendor 文件保持其第三方身份。名称、包名、API、数值基线及现有产品文案语言不变。
+- TradingView 图表归因及 vendor 文件保持其第三方身份。名称、包名、API、数值基线及现有产品文案语言不变。
 - 本阶段只形成中文提案、设计、规范和任务，并按精确路径与摘要登记语言例外；实现及浏览器验收在后续执行阶段完成。

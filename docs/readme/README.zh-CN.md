@@ -12,16 +12,6 @@
 
 [![OpenBacktesting Studio](../core/_static/studio/backtest-results-light.jpg)](../core/_static/studio/backtest-results-light.jpg)
 
-## 顶级赞助商 — Pineify
-
-<a href="https://pineify.app">
-  <img src="../assets/pineify-logo.svg" alt="Pineify" width="96">
-</a>
-
-**[Pineify](https://pineify.app) 是 OpenBacktesting 的顶级付费赞助商。** 其资金支持用于资助本项目。
-
-Pineify 是一套 AI 交易工具集，支持为多个平台创建指标与策略，集成了 Pine Script AI、Finance Agent、AI 选股、市场筛选、图表分析和 MCP 工具。[了解 Pineify →](https://pineify.app)
-
 ## 主要功能
 
 - **编写策略**：使用逐根 K 线执行的生命周期、带类型的输入、内置指标和可组合的辅助函数。
@@ -118,7 +108,7 @@ uv run --locked python scripts/check_package.py
 
 ## 翻译
 
-[英文 README](../../README.md) 是内容基准。现有简体中文、西班牙语、巴西葡萄牙语、法语、德语、意大利语和印地语译本。可通过顶部导航切换语言，更新时请遵循[翻译维护指南](TRANSLATING.md)。各语言版本的命令、API 标识符、能力边界和赞助商说明应保持一致。
+[英文 README](../../README.md) 是内容基准。现有简体中文、西班牙语、巴西葡萄牙语、法语、德语、意大利语和印地语译本。可通过顶部导航切换语言，更新时请遵循[翻译维护指南](TRANSLATING.md)。各语言版本的命令、API 标识符和能力边界应保持一致。
 
 ## 许可证与来源
 

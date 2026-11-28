@@ -12,16 +12,6 @@ Schreibe Strategien, die Kerze für Kerze ausgeführt werden, prüfe sie anhand 
 
 [![OpenBacktesting Studio](../core/_static/studio/backtest-results-light.jpg)](../core/_static/studio/backtest-results-light.jpg)
 
-## Hauptsponsor — Pineify
-
-<a href="https://pineify.app">
-  <img src="../assets/pineify-logo.svg" alt="Pineify" width="96">
-</a>
-
-**[Pineify](https://pineify.app) ist der wichtigste zahlende Sponsor von OpenBacktesting.** Seine finanzielle Unterstützung trägt zur Finanzierung des Projekts bei.
-
-Pineify ist ein KI-Trading-Toolkit zum Erstellen von Indikatoren und Strategien für verschiedene Plattformen. Es vereint Pine Script AI, einen Finanzagenten, KI-gestützte Aktienauswahl, Markt-Screening, Chartanalyse und MCP-Tools. [Pineify entdecken →](https://pineify.app)
-
 ## Funktionen
 
 - **Strategien entwickeln:** nutze einen Ausführungszyklus pro Kerze, typisierte Eingaben, integrierte Indikatoren und kombinierbare Hilfsfunktionen.
@@ -118,7 +108,7 @@ Alle Prüfungen findest du im [Entwicklungsleitfaden](https://docs.openbacktesti
 
 ## Übersetzungen
 
-Die [englische README](../../README.md) ist die maßgebliche Fassung. Übersetzungen gibt es auf vereinfachtem Chinesisch, Spanisch, brasilianischem Portugiesisch, Französisch, Deutsch, Italienisch und Hindi. Nutze die Sprachlinks oben und den [Übersetzungsleitfaden](TRANSLATING.md) für Aktualisierungen. Befehle, API-Bezeichner, Funktionsgrenzen und Sponsorenhinweise müssen in allen Sprachen übereinstimmen.
+Die [englische README](../../README.md) ist die maßgebliche Fassung. Übersetzungen gibt es auf vereinfachtem Chinesisch, Spanisch, brasilianischem Portugiesisch, Französisch, Deutsch, Italienisch und Hindi. Nutze die Sprachlinks oben und den [Übersetzungsleitfaden](TRANSLATING.md) für Aktualisierungen. Befehle, API-Bezeichner und Funktionsgrenzen müssen in allen Sprachen übereinstimmen.
 
 ## Lizenz und Herkunft
 

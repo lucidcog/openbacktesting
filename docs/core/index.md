@@ -7,7 +7,7 @@ description: Build and test Python trading strategies with OpenBacktesting. Lear
 
 Write a Python strategy, run it on historical OHLC data, and inspect trades and performance. This manual is for people using the framework.
 
-**[Run your first backtest →](quickstart.md){data-umami-event="docs-quickstart-click" data-umami-event-placement="home-primary"}** — a complete script using bundled data, with no data download or application integration required.
+**[Run your first backtest →](quickstart.md)** — a complete script using bundled data, with no data download or application integration required.
 
 ## Choose your next task
 
@@ -38,6 +38,6 @@ Write a Python strategy, run it on historical OHLC data, and inspect trades and 
 
 ## Tutorials and scope
 
-[First backtest](quickstart.md){data-umami-event="docs-quickstart-click" data-umami-event-placement="home-tutorials"} · [Trading rules](guides/trading.md) · [Indicator recipes](guides/indicators.md) · [Runnable examples](examples.md){data-umami-event="docs-examples-click" data-umami-event-placement="home-tutorials"}
+[First backtest](quickstart.md) · [Trading rules](guides/trading.md) · [Indicator recipes](guides/indicators.md) · [Runnable examples](examples.md)
 
 The engine models one asset and one settlement currency per run. The core package exports plotting data without a chart renderer; the optional [Studio](studio/index.md) supplies the local web interface. There is no live-trading connection. See [supported boundaries](limitations.md) before interpreting results.

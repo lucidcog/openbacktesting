@@ -12,7 +12,7 @@ The 750 and 800 Manrope specimens and an Inter 750 control were compared at 16, 
 - `wordmark-white.svg` and `monogram-white.svg`: white ink on dark backgrounds.
 - `favicon.svg`: self-contained dark tile with white initials.
 
-These files contain paths, not live text, and require no runtime fonts. Keep an accessible name in the host markup. Decorative duplicate images must have empty alternative text. Do not replace third-party attribution or sponsor artwork with these assets.
+These files contain paths, not live text, and require no runtime fonts. Keep an accessible name in the host markup. Decorative duplicate images must have empty alternative text. Preserve third-party attribution.
 
 ## Provenance and regeneration
 

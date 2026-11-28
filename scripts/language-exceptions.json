@@ -138,24 +138,6 @@
     },
     {
       "path": "docs/readme/README.zh-CN.md",
-      "value": "## \u9876\u7ea7\u8d5e\u52a9\u5546 \u2014 Pineify",
-      "count": 1,
-      "reason": "Intentional Simplified Chinese README translation or language navigation requested by the project owner."
-    },
-    {
-      "path": "docs/readme/README.zh-CN.md",
-      "value": "**[Pineify](https://pineify.app) \u662f OpenBacktesting \u7684\u9876\u7ea7\u4ed8\u8d39\u8d5e\u52a9\u5546\u3002** \u5176\u8d44\u91d1\u652f\u6301\u7528\u4e8e\u8d44\u52a9\u672c\u9879\u76ee\u3002",
-      "count": 1,
-      "reason": "Intentional Simplified Chinese README translation or language navigation requested by the project owner."
-    },
-    {
-      "path": "docs/readme/README.zh-CN.md",
-      "value": "Pineify \u662f\u4e00\u5957 AI \u4ea4\u6613\u5de5\u5177\u96c6\uff0c\u652f\u6301\u4e3a\u591a\u4e2a\u5e73\u53f0\u521b\u5efa\u6307\u6807\u4e0e\u7b56\u7565\uff0c\u96c6\u6210\u4e86 Pine Script AI\u3001Finance Agent\u3001AI \u9009\u80a1\u3001\u5e02\u573a\u7b5b\u9009\u3001\u56fe\u8868\u5206\u6790\u548c MCP \u5de5\u5177\u3002[\u4e86\u89e3 Pineify \u2192](https://pineify.app)",
-      "count": 1,
-      "reason": "Intentional Simplified Chinese README translation or language navigation requested by the project owner."
-    },
-    {
-      "path": "docs/readme/README.zh-CN.md",
       "value": "## \u4e3b\u8981\u529f\u80fd",
       "count": 1,
       "reason": "Intentional Simplified Chinese README translation or language navigation requested by the project owner."
@@ -354,7 +336,7 @@
     },
     {
       "path": "docs/readme/README.zh-CN.md",
-      "value": "[\u82f1\u6587 README](../../README.md) \u662f\u5185\u5bb9\u57fa\u51c6\u3002\u73b0\u6709\u7b80\u4f53\u4e2d\u6587\u3001\u897f\u73ed\u7259\u8bed\u3001\u5df4\u897f\u8461\u8404\u7259\u8bed\u3001\u6cd5\u8bed\u3001\u5fb7\u8bed\u3001\u610f\u5927\u5229\u8bed\u548c\u5370\u5730\u8bed\u8bd1\u672c\u3002\u53ef\u901a\u8fc7\u9876\u90e8\u5bfc\u822a\u5207\u6362\u8bed\u8a00\uff0c\u66f4\u65b0\u65f6\u8bf7\u9075\u5faa[\u7ffb\u8bd1\u7ef4\u62a4\u6307\u5357](TRANSLATING.md)\u3002\u5404\u8bed\u8a00\u7248\u672c\u7684\u547d\u4ee4\u3001API \u6807\u8bc6\u7b26\u3001\u80fd\u529b\u8fb9\u754c\u548c\u8d5e\u52a9\u5546\u8bf4\u660e\u5e94\u4fdd\u6301\u4e00\u81f4\u3002",
+      "value": "[\u82f1\u6587 README](../../README.md) \u662f\u5185\u5bb9\u57fa\u51c6\u3002\u73b0\u6709\u7b80\u4f53\u4e2d\u6587\u3001\u897f\u73ed\u7259\u8bed\u3001\u5df4\u897f\u8461\u8404\u7259\u8bed\u3001\u6cd5\u8bed\u3001\u5fb7\u8bed\u3001\u610f\u5927\u5229\u8bed\u548c\u5370\u5730\u8bed\u8bd1\u672c\u3002\u53ef\u901a\u8fc7\u9876\u90e8\u5bfc\u822a\u5207\u6362\u8bed\u8a00\uff0c\u66f4\u65b0\u65f6\u8bf7\u9075\u5faa[\u7ffb\u8bd1\u7ef4\u62a4\u6307\u5357](TRANSLATING.md)\u3002\u5404\u8bed\u8a00\u7248\u672c\u7684\u547d\u4ee4\u3001API \u6807\u8bc6\u7b26\u548c\u80fd\u529b\u8fb9\u754c\u5e94\u4fdd\u6301\u4e00\u81f4\u3002",
       "count": 1,
       "reason": "Intentional Simplified Chinese README translation or language navigation requested by the project owner."
     },
@@ -425,28 +407,28 @@
     },
     {
       "path": "openspec/changes/archive/2026-10-15-unify-brand-wordmark/design.md",
-      "sha256": "ffbae9105c39a81215574df849d3c2bd2fff8f18ccda7755e7e0e292b0126584",
+      "sha256": "f55ada4df0cbe17c177b323800e45b95c92aee39ec5f165ab94c507290915d5a",
       "reason": "User-authorized Simplified Chinese OpenSpec planning for the unified OpenBacktesting brand wordmark."
     },
     {
       "path": "openspec/changes/archive/2026-10-15-unify-brand-wordmark/proposal.md",
-      "sha256": "bbf183f22b8d59771d3f3d76da1b7b6e6637bd7b0762b2868782ad614a2e859b",
+      "sha256": "595fea3b085709c5697159721e7a3138575f234de5d8646a9ec0a8e78030ebed",
       "reason": "User-authorized Simplified Chinese OpenSpec planning for the unified OpenBacktesting brand wordmark."
     },
     {
       "path": "openspec/changes/archive/2026-10-15-unify-brand-wordmark/specs/brand-identity/spec.md",
-      "sha256": "375f9b6a48c421e154be3cceb6520884756056bf9afbb7d8bfc9b69413473eed",
+      "sha256": "e8b243358434028b5446ac1fde95ff2a660660e28d8fd667a43cb4a51d039cf7",
       "reason": "User-authorized Simplified Chinese OpenSpec planning for the unified OpenBacktesting brand wordmark."
     },
     {
       "path": "openspec/changes/archive/2026-10-15-unify-brand-wordmark/tasks.md",
-      "sha256": "ccecf70ebe3ff0b1eeb11f4c22b87245b789d53ae332a5147c7c00b34b17ab31",
+      "sha256": "347dabffe244581e9688175f5baf8bf48bea4f90454d2c5d327a78dc80350156",
       "reason": "User-authorized Simplified Chinese OpenSpec planning for the unified OpenBacktesting brand wordmark."
     },
     {
       "path": "openspec/changes/archive/2026-10-15-unify-brand-wordmark/implementation.md",
       "reason": "User-authorized Simplified Chinese OpenSpec brand implementation record.",
-      "sha256": "d10d46448980395af5150a9012aab8ebb08275aece0fe3789924879236f788c3"
+      "sha256": "5929244163f7156c4f6ea2da6e2056e1284ef8f6d2363283d9b15948434f596f"
     }
   ],
   "sourceManifests": [

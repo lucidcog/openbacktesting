@@ -19,10 +19,9 @@ This initial set follows the project's focus on Europe, the Americas, and India.
 
 ## Update rules
 
-1. Update the English README and every affected translation in the same change. Preserve section order and factual coverage, including sponsor disclosure, limitations, and license/provenance notices.
+1. Update the English README and every affected translation in the same change. Preserve section order and factual coverage, including limitations and license and provenance notices.
 2. Translate prose and link labels naturally. Keep commands, code blocks, package names, API identifiers, result keys, versions, and URLs unchanged. Do not imply that the detailed manual is translated.
-3. Link the manual to `https://docs.openbacktesting.com/` and its chapters and example index to their corresponding published pages. Keep source-file and language links relative to each file: use `../../` for repository-root files and `../assets/` for sponsor images. Check fragment identifiers against the destination headings.
-4. Retain Pineify's official, unmodified logo and linked top paid sponsor placement in every language. Keep asset provenance in [the asset notes](../assets/pineify-logo-attribution.md).
-5. Run `uv run --locked python scripts/check_package.py`, compare executable snippets against English, and execute changed examples. Review rendered Markdown, language navigation, local links, and logo display before submitting.
+3. Link the manual to `https://docs.openbacktesting.com/` and its chapters and example index to their corresponding published pages. Keep source-file and language links relative to each file. Use `../../` for repository-root files. Check fragment identifiers against the destination headings.
+4. Run `uv run --locked python scripts/check_package.py`, compare executable snippets against English, and execute changed examples. Review rendered Markdown, language navigation, and local links before submitting.
 
-Avoid adding unsupported installation methods, benchmark claims, compatibility guarantees, or sponsor product claims during translation. Corrections to underlying facts belong in English and all translations together.
+Avoid adding unsupported installation methods, benchmark claims, or compatibility guarantees during translation. Corrections to underlying facts belong in English and all translations together.

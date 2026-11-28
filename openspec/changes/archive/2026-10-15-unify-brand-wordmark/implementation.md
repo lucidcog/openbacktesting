@@ -12,7 +12,7 @@
 | `studio/README.md` | 增加共享字标 | 已替换并验证 |
 | `docs/core/_static/studio/` | 七张当前截图逐一检查、真实重拍旧品牌 | 已替换并验证 |
 | 其他第一方文档 | `examples/README.md` 等是文字说明，无独立 Logo；正文名称保留 | 已检查 |
-| Pineify / TradingView / vendor | 第三方品牌和归因保留 | 已确认边界 |
+| TradingView 与 vendor 素材 | 第三方品牌和归因保留 | 已确认边界 |
 
 ## 验证证据
 

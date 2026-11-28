@@ -60,13 +60,6 @@ def on_files(files, config):
             abs_src_path=str(ROOT / "scripts/install-studio.sh"),
         )
     )
-    files.append(
-        File.generated(
-            config,
-            "_static/pineify-logo.svg",
-            abs_src_path=str(ROOT / "docs/assets/pineify-logo.svg"),
-        )
-    )
     pending = [Path(file.abs_src_path) for file in files.documentation_pages()]
     visited = set()
     while pending:

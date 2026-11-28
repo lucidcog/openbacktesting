@@ -12,16 +12,6 @@ Write bar-by-bar strategies, evaluate them on historical market data, and inspec
 
 [![OpenBacktesting Studio](docs/core/_static/studio/backtest-results-light.jpg)](docs/core/_static/studio/backtest-results-light.jpg)
 
-## Top sponsor — Pineify
-
-<a href="https://pineify.app">
-  <img src="docs/assets/pineify-logo.svg" alt="Pineify" width="96">
-</a>
-
-**[Pineify](https://pineify.app) is OpenBacktesting's top paid sponsor.** Its financial support helps fund this project.
-
-Pineify is an AI trading toolkit for building indicators and strategies across multiple platforms. It brings together Pine Script AI, a Finance Agent, AI stock picking, market screening, chart analysis, and MCP tools. [Explore Pineify →](https://pineify.app)
-
 ## What you can do
 
 - **Build strategies:** use a bar-by-bar lifecycle, typed inputs, built-in indicators, and composable helpers.
@@ -141,7 +131,7 @@ For bug reports or shared strategies, include a minimal reproducer, versions, se
 
 ## Translations
 
-This English README is the source of truth. Translations cover Simplified Chinese, Spanish, Brazilian Portuguese, French, German, Italian, and Hindi. Use the language links above, and follow the [translation guide](docs/readme/TRANSLATING.md) when updating them. Keep commands, API identifiers, capability boundaries, and sponsor attribution consistent across languages.
+This English README is the source of truth. Translations cover Simplified Chinese, Spanish, Brazilian Portuguese, French, German, Italian, and Hindi. Use the language links above, and follow the [translation guide](docs/readme/TRANSLATING.md) when updating them. Keep commands, API identifiers, and capability boundaries consistent across languages.
 
 ## License and provenance
 

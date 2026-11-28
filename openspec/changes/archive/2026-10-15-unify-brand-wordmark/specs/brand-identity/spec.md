@@ -67,7 +67,7 @@
 
 ### Requirement: 资产可用性与第三方身份边界
 
-产品 MUST 从本地构建产物加载品牌资产，完整字标不得依赖额外的远程字体或服务；资产来源、版本及授权 MUST 可追溯。替换 MUST 保留 Pineify、TradingView 归因及 vendor 素材的第三方身份，不把它们替换为第一方标识。
+产品 MUST 从本地构建产物加载品牌资产，完整字标不得依赖额外的远程字体或服务；资产来源、版本及授权 MUST 可追溯。替换 MUST 保留 TradingView 归因及 vendor 素材的第三方身份。
 
 #### Scenario: 本地与安装产物
 
@@ -76,7 +76,7 @@
 
 #### Scenario: 同页第三方标识
 
-- **WHEN** 页面同时展示第一方字标、赞助商或图表归因
+- **WHEN** 页面同时展示第一方字标和图表归因
 - **THEN** OpenBacktesting 使用新品牌，第三方标识及其原有归因链接保持正确
 
 ### Requirement: 浏览器验收证据

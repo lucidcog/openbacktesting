@@ -12,16 +12,6 @@ Scrivi strategie eseguite candela per candela, valutale su dati storici di merca
 
 [![OpenBacktesting Studio](../core/_static/studio/backtest-results-light.jpg)](../core/_static/studio/backtest-results-light.jpg)
 
-## Sponsor principale — Pineify
-
-<a href="https://pineify.app">
-  <img src="../assets/pineify-logo.svg" alt="Pineify" width="96">
-</a>
-
-**[Pineify](https://pineify.app) è il principale sponsor pagante di OpenBacktesting.** Il suo sostegno economico contribuisce a finanziare questo progetto.
-
-Pineify è una suite di strumenti di trading basati sull'IA per creare indicatori e strategie su più piattaforme. Riunisce Pine Script AI, un agente finanziario, selezione di azioni con l'IA, screening dei mercati, analisi dei grafici e strumenti MCP. [Scopri Pineify →](https://pineify.app)
-
 ## Funzionalità
 
 - **Creare strategie:** usa un ciclo di esecuzione candela per candela, input tipizzati, indicatori integrati e funzioni ausiliarie componibili.
@@ -118,7 +108,7 @@ Consulta la [guida allo sviluppo](https://docs.openbacktesting.com/development/)
 
 ## Traduzioni
 
-Il [README inglese](../../README.md) è il riferimento principale. Sono disponibili traduzioni in cinese semplificato, spagnolo, portoghese brasiliano, francese, tedesco, italiano e hindi. Usa i collegamenti alle lingue in alto e segui la [guida alla traduzione](TRANSLATING.md) per aggiornarle. Mantieni coerenti comandi, identificatori API, limiti funzionali e riconoscimento dello sponsor.
+Il [README inglese](../../README.md) è il riferimento principale. Sono disponibili traduzioni in cinese semplificato, spagnolo, portoghese brasiliano, francese, tedesco, italiano e hindi. Usa i collegamenti alle lingue in alto e segui la [guida alla traduzione](TRANSLATING.md) per aggiornarle. Mantieni coerenti comandi, identificatori API e limiti funzionali.
 
 ## Licenza e provenienza
 
